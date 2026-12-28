@@ -1,5 +1,7 @@
 # Yogeshwaran V — Portfolio v2
 
+**Live portfolio:** [yogii-portfolio.vercel.app](https://yogii-portfolio.vercel.app/)
+
 Rebuilt and upgraded developer portfolio for **Yogeshwaran V**, combining sharp editorial structure with a hero-anchored **3D Orbital Core** that launches seamlessly into a scroll-driven particle tunnel.
 
 ## Tech Stack
